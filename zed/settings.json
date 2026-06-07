@@ -1,0 +1,64 @@
+{
+  "relative_line_numbers": "enabled",
+  "minimap": {
+    "show": "always",
+  },
+  "vim_mode": true,
+  "vim": {
+    "cursor_shape": {
+      "normal": "block",
+    },
+  },
+  "icon_theme": "Catppuccin Mocha",
+  "prettier": {
+    "allowed": true,
+  },
+  "toolbar": {
+    "breadcrumbs": true,
+  },
+  "buffer_font_weight": 650.0,
+  "agent_servers": {
+    "github-copilot-cli": {
+      "type": "registry",
+    },
+  },
+  "outline_panel": {
+    "button": false,
+  },
+  "collaboration_panel": {
+    "button": false,
+  },
+  "project_panel": {
+    "dock": "left",
+  },
+  "base_keymap": "VSCode",
+  "buffer_font_fallbacks": ["Consolas", "Courier New", "monospace"],
+  "buffer_font_family": "JetBrains Mono",
+  "ui_font_size": 16,
+  "buffer_font_size": 15.0,
+  "theme": {
+    "mode": "system",
+    "light": "One Dark",
+    "dark": "Catppuccin Mocha",
+  },
+  "file_types": {
+    "XML": ["xaml"],
+  },
+  "language_models": {
+    "ollama": {
+      "api_url": "http://localhost:11434",
+    },
+  },
+  "agent": {
+    "default_model": {
+      "provider": "ollama",
+      "model": "qwen2.5-coder:1.5b",
+      "enable_thinking": false,
+    },
+    "dock": "right",
+    "provider": {
+      "name": "ollama",
+      "model": "qwen2.5-coder:1.5b",
+    },
+  },
+}
