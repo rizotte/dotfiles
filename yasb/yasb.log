@@ -1,0 +1,20 @@
+2026-06-07 13:32:38,994 [INFO] [MainThread] [root/log.py:104]: YASB v2.0.2
+2026-06-07 13:32:38,995 [INFO] [CLIPipeServer] [cli_server/cli_server.py:216]: CLI server started v1.1.7
+2026-06-07 13:32:38,995 [INFO] [MainThread] [cli_server/cli_server.py:106]: Log pipe server started
+2026-06-07 13:32:39,054 [WARNING] [MainThread] [deprecation/deprecation.py:133]: [DEPRECATED] BarBlurEffect: 'acrylic' - No longer supported and can be removed from the config.
+2026-06-07 13:32:39,112 [WARNING] [MainThread] [deprecation/deprecation.py:133]: [DEPRECATED] RecycleBinConfig: 'label_shadow' - Use CSS text-shadow instead.
+2026-06-07 13:32:39,153 [WARNING] [MainThread] [deprecation/deprecation.py:133]: [DEPRECATED] GlazewmWorkspacesConfig: 'hide_empty_workspaces' - No longer supported and can be removed from the config.
+2026-06-07 13:32:39,153 [WARNING] [MainThread] [deprecation/deprecation.py:133]: [DEPRECATED] GlazewmWorkspacesConfig: 'animation' - Use CSS animations instead.
+2026-06-07 13:32:39,174 [WARNING] [MainThread] [deprecation/deprecation.py:133]: [DEPRECATED] CpuConfig: 'animation' - Use CSS animations instead.
+2026-06-07 13:32:39,189 [WARNING] [MainThread] [deprecation/deprecation.py:133]: [DEPRECATED] GpuConfig: 'animation' - Use CSS animations instead.
+2026-06-07 13:32:39,198 [WARNING] [MainThread] [deprecation/deprecation.py:133]: [DEPRECATED] PomodoroConfig: 'animation' - Use CSS animations instead.
+2026-06-07 13:32:39,207 [WARNING] [MainThread] [deprecation/deprecation.py:133]: [DEPRECATED] MemoryConfig: 'animation' - Use CSS animations instead.
+2026-06-07 13:32:39,215 [WARNING] [MainThread] [deprecation/deprecation.py:133]: [DEPRECATED] DiskConfig: 'animation' - Use CSS animations instead.
+2026-06-07 13:32:39,224 [WARNING] [MainThread] [deprecation/deprecation.py:133]: [DEPRECATED] BrightnessConfig: 'hide_unsupported' - No longer supported and can be removed from the config.
+2026-06-07 13:32:39,225 [WARNING] [MainThread] [deprecation/deprecation.py:133]: [DEPRECATED] BrightnessConfig: 'animation' - Use CSS animations instead.
+2026-06-07 13:32:39,255 [WARNING] [MainThread] [deprecation/deprecation.py:133]: [DEPRECATED] VolumeConfig: 'animation' - Use CSS animations instead.
+2026-06-07 13:32:39,267 [INFO] [MainThread] [root/service.py:52]: AudioOutputService starting...
+2026-06-07 13:32:39,304 [WARNING] [MainThread] [deprecation/deprecation.py:133]: [DEPRECATED] ClockConfig: 'animation' - Use CSS animations instead.
+2026-06-07 13:32:39,852 [INFO] [MainThread] [root/watcher.py:65]: Watching directory: c:\users\rizotte\.config\yasb
+2026-06-07 13:32:39,853 [INFO] [MainThread] [root/watcher.py:104]: Created file watcher
+2026-06-07 13:32:39,874 [INFO] [MainThread] [root/update_service.py:434]: Background update checker started
